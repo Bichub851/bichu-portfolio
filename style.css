@@ -1,0 +1,231 @@
+ section{
+    background-color: blanchedalmond;
+ }
+ .containers{
+    width: 100%;
+    height: 120vh;
+
+}
+#menu{
+    background-color: rgb(69, 131, 31);
+    display: flex;
+    justify-content: space-around;
+
+}
+.link{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    margin-left: 20px;
+
+}
+.links{
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+.container img{
+    margin-top: 10px;
+    border-radius:40%;
+    margin-right: 200px;
+   
+}
+.container{
+     display: flex;
+    justify-content: space-between;
+    
+}
+header{
+    padding-top: 40px;
+    margin-left: 200px;
+    margin-top: 100px;
+    font-size: 30px;
+}
+.bichu{
+    font-weight: 800;
+}
+.download{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+/* abouts */
+.abouts{
+    margin-top: 50px;
+    text-align: center;
+}
+.about-detail{
+    font-size: 20px;
+    margin-left: 70px;
+}
+.information{
+    margin-left: 50%;
+    margin-top: 30px;
+}
+/* skills */
+/* .heading{
+    text-align: center;
+    margin-top: 90px;
+    margin-bottom: 70px;
+}
+.skills-container{
+    display: grid;
+   
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 20px;
+    margin-top:20px ;
+}
+.bar-container{
+    margin-top: 20px;
+}
+.progress-bar{
+   margin-bottom: 20px;
+   display: flex;
+   justify-content: space-between;
+   position: relative;
+   padding: 20px;
+}
+
+.bar{
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+
+}
+.htmlbar{
+    background-color: red;
+    width: 95%;
+}
+.cssbar{
+    background-color: red;
+    width: 85%;
+}
+.pythonbar{
+    background-color: red;
+    width: 75%;
+
+} */
+
+/* contacts */
+.heading{
+    margin-left: 45%;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.skills-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.skills-image img{
+    width: 80%;
+}
+
+.bar-container
+{
+    margin-top: 70px;
+
+}
+.progress-bar{
+     margin-bottom: 20px;  
+    display: flex;
+    justify-content: space-between;
+     position: relative; 
+}
+.bar{
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 10px; 
+    position: absolute; 
+    bottom: 0px;
+}
+.htmlbar{
+    background-color: red;
+    width: 95%;
+
+}
+.cssbar{
+    background-color: red;
+    width: 85%;
+}
+.pythonbar
+{
+    background-color: red;
+    width: 75%;
+}
+
+
+
+
+
+
+
+#contacts{
+    margin: 3% 8% 0% 8%;
+    padding-bottom: 20px;
+}
+.icons{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+
+}
+.icon, .up-arrow{
+    width: 50px;
+    height: 50px;
+    margin: 0px 20px;
+    /* border: 1px solid red; */
+    border-radius:50% ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: orange; */
+}
+.icon i{
+    color: green;
+}
+.icon:hover{
+    background-image: linear-gradient(to top right,rgb(222, 44, 21), rgb(37, 174, 16));
+    animation: shake 2s;
+}
+
+@keyframes shake{
+    10%{
+        transform: rotate(15deg);
+    }
+
+    20%{
+        transform: rotate(-15deg);
+    }
+    30%{
+        transform: rotate(15deg);
+    }
+    40%{
+        transform: rotate(-15deg);
+    }
+
+}
+
+footer{
+    margin: 3rem 0%;
+    padding-bottom: 10px;
+    background-color: aqua;
+    
+}
+footer p{
+    text-align: center;
+    
+}
+.up-arrow{
+    background-image: linear-gradient(to top right,rgb(225, 39, 157), rgb(15, 108, 222));
+    float:right;
+    margin-bottom: 30px; 
+}
+html{
+    scroll-behavior: smooth;
+}
+
